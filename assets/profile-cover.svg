@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 408" width="1200" height="408">
+  <title>Slow Start, Never Stop</title>
+  <desc>Two lines of type beside a blue and mint orbital illustration.</desc>
+  <defs>
+    <linearGradient id="background" x2="1200" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d1629"/>
+      <stop offset="1" stop-color="#172744"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="938" cy="218" r="332" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2e5187" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#2e5187" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbit" x1="743" y1="113" x2="1073" y2="321" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#567cf5"/>
+      <stop offset="1" stop-color="#9affda"/>
+    </linearGradient>
+    <pattern id="grid" x="30" y="24" width="29" height="29" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#92abc9" fill-opacity=".27"/>
+    </pattern>
+    <linearGradient id="grid-fade" x2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset=".27" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="408" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="corners">
+      <rect width="1200" height="408" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#corners)">
+    <rect width="1200" height="408" fill="url(#background)"/>
+    <rect width="1200" height="408" fill="url(#glow)"/>
+    <rect x="612" y="35" width="544" height="338" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <rect x="25" y="25" width="1150" height="358" rx="13" fill="none" stroke="#a9c3e9" stroke-opacity=".17"/>
+
+    <g fill="none" stroke="#86a7da" stroke-opacity=".31">
+      <path d="M924 55v298m-228-149h456" stroke-dasharray="3 7"/>
+      <circle cx="924" cy="204" r="125"/>
+      <circle cx="924" cy="204" r="96"/>
+      <circle cx="924" cy="204" r="65"/>
+      <circle cx="924" cy="204" r="31"/>
+      <path d="M1049 204a125 125 0 0 1-125 125" stroke="#a9c4f6" stroke-opacity=".72"/>
+      <path d="M828 204a96 96 0 0 1 96-96" stroke="#a9c4f6" stroke-opacity=".72"/>
+    </g>
+    <ellipse cx="924" cy="204" rx="201" ry="65" transform="rotate(-25 924 204)" fill="none" stroke="url(#orbit)" stroke-width="1.8"/>
+    <ellipse cx="924" cy="204" rx="180" ry="48" transform="rotate(25 924 204)" fill="none" stroke="#80a9f5" stroke-opacity=".56" stroke-width="1.2"/>
+    <g fill="#9affda">
+      <circle cx="924" cy="204" r="7"/>
+      <circle cx="1106" cy="119" r="5"/>
+      <circle cx="924" cy="329" r="3"/>
+    </g>
+    <g fill="#93b4ff">
+      <circle cx="742" cy="289" r="4"/>
+      <circle cx="761" cy="128" r="3"/>
+      <circle cx="1049" cy="204" r="3"/>
+    </g>
+    <path d="M1133 311v14m-7-7h14M707 83v14m-7-7h14" fill="none" stroke="#bed3f7" stroke-opacity=".64"/>
+
+    <path d="M80 105h48" stroke="#9affda" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="750" font-size="86" letter-spacing="-4">
+      <text x="76" y="207" fill="#f1f5ff">Slow Start,</text>
+      <text x="76" y="304" fill="#9affda">Never Stop.</text>
+    </g>
+  </g>
+</svg>
