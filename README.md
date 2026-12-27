@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <a href="https://solved.ac/u/junusong12"><img src="https://mazassumnida.wtf/api/mini/generate_badge?handle=junusong12" alt="junusong12의 백준 티어" width="110" height="20"></a>
+</p>
+
+<p align="center">
   <a href="#경력">경력</a> ·
   <a href="#프로젝트">프로젝트</a> ·
   <a href="#기술-스택">기술</a> ·
@@ -27,6 +31,12 @@
 - **국민연금공단** · 행정직 6급 &nbsp; <sub>2017.12 ~ 2023.12</sub>
 
 ## 프로젝트
+
+<img align="left" src="assets/icons/lion.svg" width="52" height="80" alt="">
+
+**[한양대학교 백준 랭킹 올리기][hyu]**\
+교내 미해결 문제와 다음 순위까지 남은 문제 수를 보여줍니다.\
+`Python` `JS` &nbsp; [사자가 코딩할 때 ↗][hyu-live]
 
 <img align="left" src="assets/icons/dart.svg" width="52" height="80" alt="">
 
@@ -126,6 +136,8 @@ ChatGPT로 여행 일정을 짜고 얼굴 인식으로 사진을 분류합니다
 
 투자자산운용사 · 빅데이터분석기사 · 정보보안기사 · 네트워크관리사 2급 · AWS-SAA-03
 
+[hyu]: https://github.com/NOEL-code/baekjoon_hyu
+[hyu-live]: https://baekjoon-hyu.vercel.app/
 [travel]: https://github.com/NOEL-code/madcamp_3
 [auction]: https://github.com/NOEL-code/madcamp_4
 [finance]: https://github.com/13th-month-lucky
