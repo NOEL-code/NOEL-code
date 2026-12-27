@@ -14,7 +14,7 @@
 <p align="center">
   <a href="#경력">경력</a> ·
   <a href="#프로젝트">프로젝트</a> ·
-  <a href="#기술">기술</a> ·
+  <a href="#기술-스택">기술</a> ·
   <a href="#학업과-활동">학업</a> ·
   <a href="#논문과-자격">논문·자격</a>
 </p>
@@ -57,22 +57,39 @@ ChatGPT로 여행 일정을 짜고 얼굴 인식으로 사진을 분류합니다
 친구의 위시리스트에서 생일 선물을 골라 함께 비용을 모읍니다.\
 `React` `Express` &nbsp; [시연 영상 ↗][birthday-demo]
 
-## 기술
+## 기술 스택
 
-- **언어** &nbsp; Java · JavaScript · TypeScript · Python · C++
-- **프런트엔드** &nbsp; React · React Native · HTML5 · CSS · Tailwind CSS · styled-components
-- **백엔드** &nbsp; Spring Boot · NestJS · Express
-- **데이터베이스** &nbsp; MySQL · MongoDB
-- **협업** &nbsp; Git · Notion
+**언어**<br>
+![Java, Python, C++](assets/stack/languages.svg)
+![JavaScript, TypeScript](assets/stack/javascript-typescript.svg)
+
+**프런트엔드**<br>
+![React, React Native](assets/stack/react.svg)
+![HTML5, CSS](assets/stack/html-css.svg)
+![Tailwind CSS, styled-components](assets/stack/styling.svg)
+
+**백엔드**<br>
+![Spring Boot, NestJS, Express](assets/stack/backend.svg)
+
+**데이터베이스**<br>
+![MySQL, MongoDB](assets/stack/databases.svg)
+
+**협업**<br>
+![Git, Notion](assets/stack/tools.svg)
 
 ## 학업과 활동
 
 **한양대학교** · 정보시스템학과 &nbsp; <sub>2023.03 ~ 2026.02</sub>
 
-- <sub>2025.03 ~ 2025.07</sub> &nbsp; 한양대학교 · 카카오와 함께하는 테크포임팩트 수업 조교
-- <sub>2024.09 ~ 2025.01</sub> &nbsp; Universidad Carlos III de Madrid (UC3M) · Data Science and Engineering 교환학생
-- <sub>2024.06 ~ 2024.07</sub> &nbsp; KAIST 몰입캠프
-- <sub>2023.12 ~ 2024.06</sub> &nbsp; 신한투자증권 프로 디지털 아카데미
+- **한양대학교** &nbsp; <sub>2025.03 ~ 2025.07</sub><br>
+  카카오와 함께하는 테크포임팩트 수업 조교
+- **UC3M** · 교환학생 &nbsp; <sub>2024.09 ~ 2025.01</sub><br>
+  Universidad Carlos III de Madrid<br>
+  Data Science and Engineering
+- **KAIST** &nbsp; <sub>2024.06 ~ 2024.07</sub><br>
+  몰입캠프
+- **신한투자증권** &nbsp; <sub>2023.12 ~ 2024.06</sub><br>
+  프로 디지털 아카데미
 
 ## 논문과 자격
 

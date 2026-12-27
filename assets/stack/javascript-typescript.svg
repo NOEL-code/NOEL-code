@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="36" viewBox="0 0 214 36" role="img" aria-labelledby="name">
+  <title id="name">JavaScript, TypeScript</title>
+  <!-- Logos from Devicon (MIT). See LICENSE.txt. -->
+  <style>
+    .base { fill: #f5f7fd }
+    .ink { fill: #242844 }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #1b2134 }
+      .ink { fill: #f0f3ff }
+    }
+  </style>
+  <g id="javascript" transform="translate(0 4)">
+    <path fill="#efa510" opacity=".45" transform="translate(0 2)" d="M5 0H99v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <path class="base" d="M5 0H99v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <path fill="#efa510" opacity=".07" d="M5 0H99v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <g class="logo ink" transform="translate(5 5) scale(0.1484375)">
+      <path fill="#f0db4f" d="M1.408 1.408h125.184v125.185H1.408z"/>
+      <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981c-3.832-1.761-8.104-3.022-9.377-5.926c-.452-1.69-.512-2.642-.226-3.665c.821-3.32 4.784-4.355 7.925-3.403c2.023.678 3.938 2.237 5.093 4.724c5.402-3.498 5.391-3.475 9.163-5.879c-1.381-2.141-2.118-3.129-3.022-4.045c-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235c-5.926 6.724-4.236 18.492 2.975 23.335c7.104 5.332 17.54 6.545 18.873 11.531c1.297 6.104-4.486 8.08-10.234 7.378c-4.236-.881-6.592-3.034-9.139-6.949c-4.688 2.713-4.688 2.713-9.508 5.485c1.143 2.499 2.344 3.63 4.26 5.795c9.068 9.198 31.76 8.746 35.83-5.176c.165-.478 1.261-3.666.38-8.581M69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149c-1.713 3.558-6.152 3.117-8.175 2.427c-2.059-1.012-3.106-2.451-4.319-4.485c-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901c4.462 2.678 10.459 3.499 16.731 2.059c4.082-1.189 7.604-3.652 9.448-7.401c2.666-4.915 2.094-10.864 2.07-17.444c.06-10.735.001-21.468.001-32.237"/>
+    </g>
+    <text class="ink" x="30" y="19" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" textLength="66" lengthAdjust="spacingAndGlyphs">JavaScript</text>
+  </g>
+  <g id="typescript" transform="translate(109 4)">
+    <path fill="#2078e2" opacity=".45" transform="translate(0 2)" d="M5 0H100v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <path class="base" d="M5 0H100v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <path fill="#2078e2" opacity=".07" d="M5 0H100v2h3v3h2v19h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z"/>
+    <g class="logo ink" transform="translate(5 5) scale(0.1484375)">
+      <path fill="#fff" d="M22.67 47h99.67v73.67H22.67z"/>
+      <path fill="#007acc" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 0 1 7.82 4.5a20.6 20.6 0 0 1 3 4c0 .16-5.4 3.81-8.69 5.85c-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 0 0-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.6 4.6 0 0 0 .54 2.34c.83 1.73 2.38 2.76 7.24 4.86c8.95 3.85 12.78 6.39 15.16 10c2.66 4 3.25 10.46 1.45 15.24c-2 5.2-6.9 8.73-13.83 9.9a38.3 38.3 0 0 1-9.52-.1a23 23 0 0 1-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9 9 0 0 1 1.15-.73L82 101l3.59-2.08l.75 1.11a16.8 16.8 0 0 0 4.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 0 0 .69-6.92c-1-1.39-3-2.56-8.59-5c-6.45-2.78-9.23-4.5-11.77-7.24a16.5 16.5 0 0 1-3.43-6.25a25 25 0 0 1-.22-8c1.33-6.23 6-10.58 12.82-11.87a31.7 31.7 0 0 1 9.49.26zm-29.34 5.24v5.12H56.66v46.23H45.15V69.26H28.88v-5a49 49 0 0 1 .12-5.17C29.08 59 39 59 51 59h21.83z"/>
+    </g>
+    <text class="ink" x="30" y="19" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" textLength="67" lengthAdjust="spacingAndGlyphs">TypeScript</text>
+  </g>
+</svg>
