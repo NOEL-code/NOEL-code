@@ -1,93 +1,84 @@
-![Slow Start, Never Stop](assets/profile-cover.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-cover-dark.svg">
+  <img src="assets/profile-cover.svg" width="100%" alt="NOEL — Slow Start, Never Stop. 한강을 따라 달리는 흰색 자동차와 서울의 풍경">
+</picture>
 
-<h1 align="center">정우성</h1>
+<h3 align="center">안녕하세요, 개발자 정우성입니다.</h3>
 
 <p align="center">
-  새로운 기술과 새로운 인연을 좋아합니다.<br>
-  팀과 함께 어려운 문제에 도전하는 일을 좋아합니다.
+  동료들과 어려운 문제를 푸는 걸 좋아합니다.<br>
+  웹과 모바일에서 AI를 활용하는 데 관심이 있습니다.
 </p>
 
 <p align="center">
+  <a href="#경력">경력</a> ·
   <a href="#프로젝트">프로젝트</a> ·
-  <a href="#경력과-학업">경력과 학업</a> ·
-  <a href="#기술-스택">기술 스택</a> ·
-  <a href="#논문과-자격">논문과 자격</a>
+  <a href="#기술">기술</a> ·
+  <a href="#학업과-활동">학업</a> ·
+  <a href="#논문과-자격">논문·자격</a>
 </p>
 
----
+## 경력
+
+- **현대자동차 ICT 본부** &nbsp; <sub>2026.07 ~</sub>
+- **SAP Labs Korea** &nbsp; <sub>2025.07 ~ 2025.12</sub>
+- **국민연금공단** · 행정직 6급 &nbsp; <sub>2017.12 ~ 2023.12</sub>
 
 ## 프로젝트
 
-### AI 여행 추천·앨범 정리
+<img align="left" src="assets/icons/dart.svg" width="52" height="80" alt="">
 
-ChatGPT로 여행지를 추천하고 얼굴 인식으로 사진 앨범을 정리하는 앱입니다.\
-**KAIST 몰입캠프 우수작** · `React Native` `NestJS` · [GitHub][travel]
+**[DarT][travel]** · KAIST 몰입캠프 우수작\
+ChatGPT로 여행 일정을 짜고 얼굴 인식으로 사진을 분류합니다.\
+`React Native` `NestJS` `Python`
 
-### 경매 플랫폼
+<img align="left" src="assets/icons/auction.svg" width="52" height="80" alt="">
 
-**KAIST 몰입캠프 우수작** · `React` `Express` · [GitHub][auction]
+**[AUCTION][auction]** · KAIST 몰입캠프 우수작\
+최고 입찰가가 같으면 게임으로 낙찰자를 정하는 경매 서비스입니다.\
+`React` `Express`
 
-### 청년 자산형성 서비스
+<img align="left" src="assets/icons/fund.svg" width="52" height="80" alt="">
 
-연말정산 절세와 ETF 투자를 지원하는 서비스입니다.\
-신한투자증권 · `React` `Express` · [GitHub][finance] · [시연 영상][finance-demo]
+**[13월][finance]** · 신한투자증권\
+절세·투자 서비스에서 ETF·뉴스·마이페이지 개발과 배포를 맡았습니다.\
+`React` `Express` &nbsp; [시연 영상 ↗][finance-demo]
 
-### 수면 일기
+<img align="left" src="assets/icons/sleep.svg" width="52" height="80" alt="">
 
-한양대학교 × LG전자 · `React` `Spring Boot` · [GitHub][sleep] · [시연 영상][sleep-demo]
+**[InsomniaDiary][sleep]** · 한양대학교 × LG전자\
+카페인 섭취량과 운동 시간에 따른 수면 패턴을 보여줍니다.\
+`React` `Spring Boot` &nbsp; [시연 영상 ↗][sleep-demo]
 
-### 생일선물 펀딩
+<img align="left" src="assets/icons/gift.svg" width="52" height="80" alt="">
 
-신한투자증권 · `React` `Express` · [GitHub][birthday] · [시연 영상][birthday-demo]
+**[티끌모아 맥북][birthday]** · 신한투자증권\
+친구의 위시리스트에서 생일 선물을 골라 함께 비용을 모읍니다.\
+`React` `Express` &nbsp; [시연 영상 ↗][birthday-demo]
 
-## 경력과 학업
+## 기술
 
-### 경력
+- **언어** &nbsp; Java · JavaScript · TypeScript · Python · C++
+- **프런트엔드** &nbsp; React · React Native · HTML5 · CSS · Tailwind CSS · styled-components
+- **백엔드** &nbsp; Spring Boot · NestJS · Express
+- **데이터베이스** &nbsp; MySQL · MongoDB
+- **협업** &nbsp; Git · Notion
 
-| 기간 | 소속 및 역할 |
-| --- | --- |
-| 2025.07 – 2025.12 | **SAP Labs Korea** |
-| 2017.12 – 2023.12 | **국민연금공단** (National Pension Service) · 행정직 6급 |
+## 학업과 활동
 
-### 학업 및 활동
+**한양대학교** · 정보시스템학과 &nbsp; <sub>2023.03 ~ 2026.02</sub>
 
-| 기간 | 학교 및 활동 |
-| --- | --- |
-| 2023.03 – 2026.02 | **한양대학교** · 정보시스템학과 |
-| 2024.09 – 2025.01 | **Universidad Carlos III de Madrid (UC3M)** · Data Science and Engineering 교환학생 |
-| 2025.03 – 2025.07 | **한양대학교** · 카카오와 함께하는 테크포임팩트 Teaching Assistant |
-| 2024.06 – 2024.07 | **KAIST** · 몰입캠프 |
-| 2023.12 – 2024.06 | **신한투자증권** · 프로 디지털 아카데미 |
-
-## 기술 스택
-
-관심 분야는 **AI**입니다.
-
-**언어**\
-![Java][badge-java] ![JavaScript][badge-javascript] ![TypeScript][badge-typescript] ![Python][badge-python] ![C++][badge-cpp]
-
-**프런트엔드**\
-![HTML5][badge-html] ![CSS][badge-css] ![React][badge-react] ![React Native][badge-react-native] ![Tailwind CSS][badge-tailwind] ![styled-components][badge-styled]
-
-**백엔드**\
-![Express][badge-express] ![Spring Boot][badge-spring] ![NestJS][badge-nest]
-
-**데이터베이스**\
-![MongoDB][badge-mongo] ![MySQL][badge-mysql]
-
-**협업 도구**\
-![Git][badge-git] ![Notion][badge-notion]
+- <sub>2025.03 ~ 2025.07</sub> &nbsp; 한양대학교 · 카카오와 함께하는 테크포임팩트 수업 조교
+- <sub>2024.09 ~ 2025.01</sub> &nbsp; Universidad Carlos III de Madrid (UC3M) · Data Science and Engineering 교환학생
+- <sub>2024.06 ~ 2024.07</sub> &nbsp; KAIST 몰입캠프
+- <sub>2023.12 ~ 2024.06</sub> &nbsp; 신한투자증권 프로 디지털 아카데미
 
 ## 논문과 자격
 
-### 논문
-
-**시계열 구간 기반 확률적 변형을 활용한 Website Fingerprinting 방어 기법 설계 및 성능평가**\
-정우성, 이승환, 유서현 · 2025.07.05\
 **금상** · 한국디지털콘텐츠학회 하계종합학술대회 대학생 논문경진대회
 
-<details>
-<summary><strong>자격증과 어학 성적</strong></summary>
+> **시계열 구간 기반 확률적 변형을 활용한 Website Fingerprinting 방어 기법 설계 및 성능평가**\
+> 정우성, 이승환, 유서현 · 2025.07.05
 
 ### 자격증
 
@@ -116,8 +107,6 @@ ChatGPT로 여행지를 추천하고 얼굴 인식으로 사진 앨범을 정리
 
 투자자산운용사 · 빅데이터분석기사 · 정보보안기사 · 네트워크관리사 2급 · AWS-SAA-03
 
-</details>
-
 [travel]: https://github.com/NOEL-code/madcamp_3
 [auction]: https://github.com/NOEL-code/madcamp_4
 [finance]: https://github.com/13th-month-lucky
@@ -126,22 +115,3 @@ ChatGPT로 여행지를 추천하고 얼굴 인식으로 사진 앨범을 정리
 [sleep-demo]: https://www.youtube.com/watch?v=L3_mRzCGa24
 [birthday]: https://github.com/mini-macbook/PDA-mini-macbook
 [birthday-demo]: https://www.youtube.com/watch?v=SiVgwYqACRc
-
-[badge-java]: https://img.shields.io/badge/Java-243454?style=flat-square&logo=openjdk&logoColor=white
-[badge-javascript]: https://img.shields.io/badge/JavaScript-243454?style=flat-square&logo=javascript&logoColor=F7DF1E
-[badge-typescript]: https://img.shields.io/badge/TypeScript-243454?style=flat-square&logo=typescript&logoColor=79BBFF
-[badge-python]: https://img.shields.io/badge/Python-243454?style=flat-square&logo=python&logoColor=FFD43B
-[badge-cpp]: https://img.shields.io/badge/C%2B%2B-243454?style=flat-square&logo=cplusplus&logoColor=9DCBFF
-[badge-html]: https://img.shields.io/badge/HTML5-243454?style=flat-square&logo=html5&logoColor=FF906A
-[badge-css]: https://img.shields.io/badge/CSS-243454?style=flat-square&logo=css&logoColor=C5B2FF
-[badge-react]: https://img.shields.io/badge/React-243454?style=flat-square&logo=react&logoColor=61DAFB
-[badge-react-native]: https://img.shields.io/badge/React%20Native-243454?style=flat-square&logo=react&logoColor=61DAFB
-[badge-tailwind]: https://img.shields.io/badge/Tailwind%20CSS-243454?style=flat-square&logo=tailwindcss&logoColor=5EE5F5
-[badge-styled]: https://img.shields.io/badge/styled--components-243454?style=flat-square&logo=styledcomponents&logoColor=F2A5CD
-[badge-express]: https://img.shields.io/badge/Express-243454?style=flat-square&logo=express&logoColor=white
-[badge-spring]: https://img.shields.io/badge/Spring%20Boot-243454?style=flat-square&logo=springboot&logoColor=A7E078
-[badge-nest]: https://img.shields.io/badge/NestJS-243454?style=flat-square&logo=nestjs&logoColor=FF829D
-[badge-mongo]: https://img.shields.io/badge/MongoDB-243454?style=flat-square&logo=mongodb&logoColor=86E789
-[badge-mysql]: https://img.shields.io/badge/MySQL-243454?style=flat-square&logo=mysql&logoColor=8ACCFF
-[badge-git]: https://img.shields.io/badge/Git-243454?style=flat-square&logo=git&logoColor=FF997F
-[badge-notion]: https://img.shields.io/badge/Notion-243454?style=flat-square&logo=notion&logoColor=white
